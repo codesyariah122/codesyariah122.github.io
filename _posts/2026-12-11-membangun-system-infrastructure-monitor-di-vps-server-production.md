@@ -4,7 +4,7 @@ title: "Membangun System Monitoring Server VPS Production Di local dengan runtim
 author: "puji"
 categories: [Server VPS, Linux, Ubuntu, SysAdmin, Cyber Security]
 image: assets/images/post/membangun-system-infrastructure-monitor-di-vps-server-production/cover-social.jpg
-hero_image: assets/images/post/membangun-system-infrastructure-monitor-di-vps-server-production/cover.jpeg
+hero_image: assets/images/post/membangun-system-infrastructure-monitor-di-vps-server-production/cover-social.jpg
 og_image_width: 1200
 og_image_height: 630
 og_image_type: image/jpeg
